@@ -1,0 +1,32 @@
+<p>Himalayan Companion is the ideal company for you who want to go on <strong><a href="https://www.himalayancompanion.com/dolpo-trek-itinerary-dolpo-trekking-itinerary" target="_blank" rel="noreferrer noopener">Dolpo trekking in Nepal</a></strong>. We are experienced, and professional, and with a good sense of the culture that is so present in Nepal. You first come to Nepal for the mountains but from then on you come for the people. We are known to bring people together for very memorable moments.</p>
+
+<h2>Comfortable &amp; memorable journey</h2>
+
+<p>We also run individual and small group treks and only use local guides and porters, sourcing local food and accommodation, ensuring the locals of the remote area directly benefit from your spending. Our highly qualified and experienced teams are handling work professionally and the team is knowledgeable about the place, culture, people, routes, and trails so we make travel for our clients&#8217; simple, safe, exciting, comfortable &amp; memorable journey of <strong><a href="https://www.himalayancompanion.com/dolpo-trekking-map-dolpo-trek-map" target="_blank" rel="noreferrer noopener">Lower and Upper Dolpo Trek</a></strong>. We are providing the most acceptable and competitive prices for all packages and all sizes of groups.</p>
+
+<h2>Expertise to handle trekkers&#8217; needs</h2>
+
+<p>We know the value for money so it will be the best reasonable price. We are always ready to assist our clients to organize tours and travel packages with complete understanding and expertise to handle the need of each individual client. We ensure that your holiday is more than your desired dream and we provide our support &amp; cooperation from your arrival to final departure we timely ensure the best <strong><a href="https://www.himalayancompanion.com/limi-valley-trek" target="_blank" rel="noreferrer noopener">Limi Valley Trek</a></strong> journey times and a fun-filled holiday.</p>
+
+<h2>Easy to book trekking tours</h2>
+
+<p>We are highly committed to customer service excellence from the very first point of inquiry. We also offer <strong><a href="https://www.himalayancompanion.com/dolpo-region" target="_blank" rel="noreferrer noopener">Dolpo region Trek</a></strong> service for those who want something a little bit different or special. Our handy booking system helps to check real-time availability and booking confirmation. Our bond with our clients is based on trust and understanding. We have also an amazing team who with their outstanding skills try their best to make your trip the best one of your life.</p>
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img decoding="async" loading="lazy" src="https://theworldwideads.com/news/wp-content/uploads/2022/11/Upper-Dolpo-in-Nepal-1024x514.jpg" alt="Dolpo trekking in Nepal" class="wp-image-3770" width="618" height="309" srcset="[https://theworldwideads.com/news/wp-content/uploads/2022/11/Upper-Dolpo-in-Nepal-1024x514.jpg 1024w](https://theworldwideads.com/news/wp-content/uploads/2022/11/Upper-Dolpo-in-Nepal-1024x514.jpg),[ https://theworldwideads.com/news/wp-content/uploads/2022/11/Upper-Dolpo-in-Nepal-300x151.jpg 300w](https://theworldwideads.com/news/wp-content/uploads/2022/11/Upper-Dolpo-in-Nepal-300x151.jpg),[ https://theworldwideads.com/news/wp-content/uploads/2022/11/Upper-Dolpo-in-Nepal-768x385.jpg 768w](https://theworldwideads.com/news/wp-content/uploads/2022/11/Upper-Dolpo-in-Nepal-768x385.jpg),[ https://theworldwideads.com/news/wp-content/uploads/2022/11/Upper-Dolpo-in-Nepal.jpg 1050w](https://theworldwideads.com/news/wp-content/uploads/2022/11/Upper-Dolpo-in-Nepal.jpg)" sizes="(max-width: 618px) 100vw, 618px" /></figure></div>
+
+<h2>We care about food and Health</h2>
+
+<p>It is our primary concern that you should remain in good health throughout your holiday. When camping we make sure that food is expertly and hygienically prepared and we aim to serve a mixture of local and European-style dishes. We try to provide substantial meals with as much variety as possible and routinely cater to vegetarians.</p>
+
+<h2>Tailored-made custom trips</h2>
+
+<p>We offer tailored made trekking itineraries, designed to match our client’s unique trekking preferences and requirements. Whichever trekking region such as trekking in the<strong> Dolpo trekking in Nepal</strong> or <strong><a href="https://www.himalayancompanion.com/upper-humla-circuit-trek" target="_blank" rel="noreferrer noopener">Humla Trek</a></strong>, or other treks in Himalayas we carefully plan, attention to detail, and design trek itineraries just the way you want and deliver all information required for the client’s safety, comfort, and pleasure.</p>
+
+<h2><strong>Contact Details</strong> :</h2>
+
+<p>Business Name: <strong>Himalayan Companion Treks and Expedition</strong><br>Contact Person: Jag Bahadur Budha<br>Country/Region: Kathmandu, Nepal<br>Street Address: Samakhusi<br>City: Kathmandu<br>State: Bagmati<br>Postal Code:+97701<br>Web: <strong><a href="https://www.himalayancompanion.com/">https://www.himalayancompanion.com/</a></strong></p>
+
+<h2>Further More Information :</h2>
+
+<p><strong><a href="https://www.himalayancompanion.com/dolpo-trek-itinerary-dolpo-trekking-itinerary" target="_blank" rel="noreferrer noopener">Dolpo trekking route</a> | <a href="https://www.himalayancompanion.com/dolpo-trek-itinerary-dolpo-trekking-itinerary" target="_blank" rel="noreferrer noopener">Dolpo trekking in Nepal</a> | <a href="https://www.himalayancompanion.com/upper-dolpo-trekking" target="_blank" rel="noreferrer noopener">Dolpo Trekking Package</a> | <a href="https://www.himalayancompanion.com/dolpo-trek-itinerary-dolpo-trekking-itinerary" target="_blank" rel="noreferrer noopener">Dolpo Trekking</a> | <a href="https://www.himalayancompanion.com/lower-dolpo-circuit-trek" target="_blank" rel="noreferrer noopener">Lower Dolpo Trek</a> | <a href="https://www.himalayancompanion.com/dolpo-region" target="_blank" rel="noreferrer noopener">Dolpo Trek</a> | <a href="https://www.himalayancompanion.com/dolpo-mugu-trek" target="_blank" rel="noreferrer noopener">Upper Dolpo Trek</a> | <a href="https://www.himalayancompanion.com/upper-dolpo-upper-mustang-trek" target="_blank" rel="noreferrer noopener">Upper Dolpo Upper Mustang Trek</a> | <a href="https://www.himalayancompanion.com/dolpo-jomsom-trek" target="_blank" rel="noreferrer noopener">Dolpo Jomsom Trek</a></strong></p>
